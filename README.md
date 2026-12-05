@@ -1,8 +1,6 @@
 # 转型参谋
 
-AI 蒲公英开放案例参谋 · CaseAgent（首版）
-
-开放案例参谋：在支持远程 MCP 的 AI 客户端中查询，或从自己的 Agent 调用 HTTP API。
+转型参谋 支持远程 MCP 的 AI 客户端中查询，或从自己的 Agent 调用 HTTP API
 
 ## 注册与密钥
 
