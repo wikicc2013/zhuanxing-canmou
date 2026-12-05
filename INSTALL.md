@@ -25,7 +25,7 @@
 
 让助手“列出转型参谋可用工具，不查询案例”。看见 search_projects 和 detail_projects 后才开始正式检索；精选库工具按账号权限出现。
 
-## 4. WorkBuddy（也常拼作 workdbuddy）
+## WorkBuddy
 
 用户已确认接入验证通过。在连接器/MCP管理中新增自定义远程MCP，填上表参数并启用；支持JSON的入口可参考mcp.json。官方连接器文档支持 streamableHttp 与 headers 中的环境变量引用，但不同客户端形态的配置路径可能不同，不把IDE路径直接用于桌面办公版。
 
