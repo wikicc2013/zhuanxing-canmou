@@ -85,3 +85,5 @@ python install.py --check
 验收报告应包含：客户端与版本（能识别时）、配置位置、连接检查结果、发现的工具名称、需要用户完成的步骤。不得展示密钥。千问办公、WorkBuddy、自定义Agent为用户确认验证；OpenClaw为文档接入路线，不能标成已实测。
 
 官方参考：[WorkBuddy连接器](https://open.workbuddy.cn/docs/connector)、[WorkBuddy连接器管理](https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Connector)。
+
+GitHub接入不等于付费会员：普通注册账号仅增加MCP调用权限（150个不同案例试用），其他能力与普通注册账号相同。只有支付并开通相应套餐后，才享有对应高级会员权益；案例会员默认5000个不同案例。创建密钥、安装或申请增加调用额度不提升会员等级。HTTP工具接口与MCP共用权限，不额外解锁网站会员功能。
