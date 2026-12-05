@@ -6,7 +6,7 @@ AI 蒲公英开放案例参谋 · CaseAgent（首版）
 
 ## 注册与密钥
 
-1. 在服务站的 `/login.html` 注册自己的账号。
+1. 访问服务站 [http://caseagent.cn/](http://caseagent.cn/)，进入 [注册 / 登录页面](http://caseagent.cn/login.html) 注册自己的账号。
 2. 登录后打开 `/transformation-advisor.html` 创建个人密钥。
 3. 设置环境变量 `CASEAGENT_TOKEN`，不要提交密钥到 GitHub。
 
