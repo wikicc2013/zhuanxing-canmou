@@ -2,6 +2,12 @@
 
 转型参谋 支持远程 MCP 的 AI 客户端中查询，或从自己的 Agent 调用 HTTP API
 
+## 售后服务
+
+部署遇到问题，请联系响哥微信 **`Im202505`**，也可以申请加入 **转型有术案例群**。
+
+[打开售后服务页面（含微信二维码）](SUPPORT.md)
+
 ## 安装与自动接入
 
 - **必须先注册个人账号**：[注册 / 登录](https://caseagent.cn/login.html)，再到 [个人密钥页面](https://caseagent.cn/transformation-advisor.html) 创建自己的密钥。

@@ -87,3 +87,7 @@ python install.py --check
 官方参考：[WorkBuddy连接器](https://open.workbuddy.cn/docs/connector)、[WorkBuddy连接器管理](https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Connector)。
 
 GitHub接入不等于付费会员：普通注册账号仅增加MCP调用权限（150个不同案例试用），其他能力与普通注册账号相同。只有支付并开通相应套餐后，才享有对应高级会员权益；案例会员默认5000个不同案例。创建密钥、安装或申请增加调用额度不提升会员等级。HTTP工具接口与MCP共用权限，不额外解锁网站会员功能。
+
+## 售后服务与案例群
+
+部署或接入遇到问题，请联系响哥微信 **`Im202505`**，也可以申请加入 **转型有术案例群**。查看 [售后服务页面与微信二维码](SUPPORT.md)。
