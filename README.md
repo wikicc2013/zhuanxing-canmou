@@ -1,0 +1,37 @@
+# 转型参谋
+
+AI 蒲公英开放案例参谋 · CaseAgent（首版）
+
+开放案例参谋：在支持远程 MCP 的 AI 客户端中查询，或从自己的 Agent 调用 HTTP API。
+
+## 注册与密钥
+
+1. 在服务站的 `/login.html` 注册自己的账号。
+2. 登录后打开 `/transformation-advisor.html` 创建个人密钥。
+3. 设置环境变量 `CASEAGENT_TOKEN`，不要提交密钥到 GitHub。
+
+免费账号累计解锁150个不同项目案例，搜索返回的案例也计入解锁。详情、重复搜索、跨密钥查询同一稳定ID不重复计数。一次批量请求超额时整个批次不返回、不扣量，可减小limit。不同账号独立计数；精选库仍需要对应会员权益。账号封禁、密钥撤销和服务暂停仍会阻止访问。
+
+## MCP
+
+地址：`https://caseagent.cn/api/transformation-advisor/mcp`
+
+传输：Streamable HTTP，POST，JSON响应。请求头 `Authorization: Bearer <个人密钥>`。支持 initialize、tools/list、tools/call。协议版本2025-06-18。工具 search_projects、detail_projects，以及有权限时的 search_selected、detail_selected。客户端配置格式见 mcp.json，TOKEN_PLACEHOLDER 必须替换，环境变量替换规则由客户端决定。
+
+WorkBuddy、千问办公请确认当前版本支持远程 MCP 和 Bearer 请求头；尚未完成这两个客户端的实机验收。不支持MCP时，可由自定义工具调用下方HTTP API。
+
+## HTTP API
+
+POST `/api/caseagent/v1/call`，请求头同上并设置 Content-Type: application/json。
+
+请求：`{"tool":"search_projects","arguments":{"query":"质检","limit":3}}`
+
+详情：`{"tool":"detail_projects","arguments":{"id":"从搜索结果获取的ID"}}`
+
+成功返回 `{ok,data,usage}`。额度不足返回HTTP429，提示前往 `/membership.html`；首版付款后的MCP额度由管理员确认并配置，不承诺自动充值。已购配置额度保留，响哥账号不限量。
+
+运行 `python caseagent.py 质检` 获得案例证据包。将证据包交给你自己的模型，使用 SYSTEM_PROMPT.md 生成带来源的建议；本仓库不附带模型密钥或托管模型推理。
+
+## 发布状态
+
+本目录是可单独发布的开发者接入包，不含案例数据库、服务端源码及凭证。新增HTTP接口与免费额度需要服务端部署后才生效；GitHub提供接入代码和文档；新增HTTP接口及150案例免费额度尚未部署云端。用户数据不应提交到仓库。
