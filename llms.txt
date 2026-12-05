@@ -13,3 +13,7 @@ Endpoint: https://caseagent.cn/api/transformation-advisor/mcp
 Transport: Streamable HTTP
 Authentication: Authorization Bearer personal token
 No anonymous access. Never share credentials. Installation probes must not call case search/detail tools.
+
+- [AI蒲公英会员介绍](https://my.feishu.cn/wiki/M9Tyw5Kd8iIAmhknhN2cXC9hnVe)
+
+Free trial: 150 distinct cases. AI蒲公英案例会员: default 5000 distinct cases. Contact the administrator directly to request more quota. Account-specific configured quotas take precedence.
