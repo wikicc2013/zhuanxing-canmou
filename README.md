@@ -2,6 +2,17 @@
 
 转型参谋 支持远程 MCP 的 AI 客户端中查询，或从自己的 Agent 调用 HTTP API
 
+## 安装与自动接入
+
+- **必须先注册个人账号**：[注册 / 登录](https://caseagent.cn/login.html)，再到 [个人密钥页面](https://caseagent.cn/transformation-advisor.html) 创建自己的密钥。
+- 人工安装、千问办公、WorkBuddy、自定义 Agent、OpenClaw：阅读 [通用安装指南](INSTALL.md)。
+- 让 Agent 自动读取并配置：从 [AGENTS.md](AGENTS.md) 开始；机器可读入口为 [llms.txt](llms.txt)。
+- 本仓库配置的是远程服务，不需要下载案例库或启动本地案例服务器。读取这些文件不等于已经安装；需配置成功并通过连接检查。
+
+复制这段文字给你的 AI：
+
+> 请帮我接入转型参谋。读取 https://github.com/wikicc2013/zhuanxing-canmou 的 AGENTS.md 和 INSTALL.md，识别当前客户端与配置格式，保留已有配置并完成接入。必须先提醒我在 https://caseagent.cn/login.html 注册自己的账号，并在 https://caseagent.cn/transformation-advisor.html 创建个人密钥；不要替我注册或使用他人密钥。密钥通过客户端安全输入或本地环境变量填写，不要让我发到聊天里。先只做初始化与工具发现，不读取案例。完成后报告实际检查结果；需要人工启用连接器时指出具体步骤。
+
 ## 注册与密钥
 
 1. 访问服务站 [http://caseagent.cn/](http://caseagent.cn/)，进入 [注册 / 登录页面](http://caseagent.cn/login.html) 注册自己的账号。

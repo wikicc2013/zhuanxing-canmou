@@ -1,0 +1,15 @@
+# 转型参谋
+> 远程案例检索与详情证据服务。必须注册个人账号并创建个人密钥。
+
+- [Agent安装指引](https://raw.githubusercontent.com/wikicc2013/zhuanxing-canmou/main/AGENTS.md)
+- [通用安装说明](https://raw.githubusercontent.com/wikicc2013/zhuanxing-canmou/main/INSTALL.md)
+- [配置模板](https://raw.githubusercontent.com/wikicc2013/zhuanxing-canmou/main/mcp.json)
+- [安装检查脚本](https://raw.githubusercontent.com/wikicc2013/zhuanxing-canmou/main/install.py)
+- [业务提示词](https://raw.githubusercontent.com/wikicc2013/zhuanxing-canmou/main/SYSTEM_PROMPT.md)
+- [注册账号](https://caseagent.cn/login.html)
+- [创建个人密钥](https://caseagent.cn/transformation-advisor.html)
+
+Endpoint: https://caseagent.cn/api/transformation-advisor/mcp
+Transport: Streamable HTTP
+Authentication: Authorization Bearer personal token
+No anonymous access. Never share credentials. Installation probes must not call case search/detail tools.
