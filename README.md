@@ -18,7 +18,7 @@ AI 蒲公英开放案例参谋 · CaseAgent（首版）
 
 传输：Streamable HTTP，POST，JSON响应。请求头 `Authorization: Bearer <个人密钥>`。支持 initialize、tools/list、tools/call。协议版本2025-06-18。工具 search_projects、detail_projects，以及有权限时的 search_selected、detail_selected。客户端配置格式见 mcp.json，TOKEN_PLACEHOLDER 必须替换，环境变量替换规则由客户端决定。
 
-WorkBuddy、千问办公请确认当前版本支持远程 MCP 和 Bearer 请求头；尚未完成这两个客户端的实机验收。不支持MCP时，可由自定义工具调用下方HTTP API。
+已验证接入：千问办公、WorkBuddy、自定义 Agent（用户于2026-12-06确认）。可使用个人密钥接入案例参谋。
 
 ## HTTP API
 
